@@ -1,0 +1,7 @@
+This page is a list of video lectures which should be useful for all Computer Science Students at Northern Arizona University.
+
+- [emacs and python](https://www.youtube.com/playlist?list=PLwc48KSH3D1OeAHFQhWpd8Fz8rLhTaD7t)
+  - TODO completion
+  - TODO debugging
+- [Emacs and R](https://www.youtube.com/playlist?list=PLwc48KSH3D1Onsed66FPLywMSIQmAhUYJ)
+- TODO Emacs and C
