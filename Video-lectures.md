@@ -1,6 +1,7 @@
 This page is a list of video lectures which should be useful for all Computer Science Students at Northern Arizona University.
 
 - [emacs and python](https://www.youtube.com/playlist?list=PLwc48KSH3D1OeAHFQhWpd8Fz8rLhTaD7t)
+  - [Elpy IDE manual](https://elpy.readthedocs.io/en/latest/ide.html#interactive-python)
   - TODO completion
   - TODO debugging
   - TODO plotting
