@@ -7,3 +7,4 @@ This page is a list of video lectures which should be useful for all Computer Sc
   - TODO plotting
 - [Emacs and R](https://www.youtube.com/playlist?list=PLwc48KSH3D1Onsed66FPLywMSIQmAhUYJ)
 - TODO Emacs and C
+  - [c completion in emacs using company, irony, and company-irony](http://cachestocaches.com/2015/8/c-completion-emacs/)
